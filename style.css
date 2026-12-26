@@ -27,7 +27,6 @@ pre { font: inherit; }
 a.name:hover { background: none; }
 @keyframes uncover { from { clip-path: inset(0); } to { clip-path: inset(0 0 0 100%); } }
 .tag { margin-top: 14px; }
-.tag::after { content: ""; display: inline-block; width: .6em; height: 1.05em; margin-left: .5ch; vertical-align: -.17em; background: var(--link); animation: blink 1.1s steps(2, jump-none) 6 alternate; }
 nav { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 0 3ch; }
 nav span > * { margin: 0 1ch; font-weight: 400; }
 header { padding-bottom: 24px; border-bottom: 1px solid var(--rule); }
@@ -38,7 +37,6 @@ header { padding-bottom: 24px; border-bottom: 1px solid var(--rule); }
 .z { color: transparent; } .a { color: #1f1740; } .b { color: #34267a; } .c { color: #4b38ab; } .d { color: #6850dc; }
 .e { color: #8771ff; } .f { color: #a797ff; } .g { color: #cdc3ff; } .h { color: #fff; }
 @keyframes print { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
-@keyframes blink { from { opacity: 1; } to { opacity: 0; } }
 
 h1.page, h2 { font-size: 24px; font-weight: 400; line-height: 1.4; color: var(--head); }
 section, article { margin-top: 38px; }
@@ -48,11 +46,11 @@ section:target h2 { color: #fff; }
 ul { list-style: none; }
 footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--rule); color: var(--mute); }
 
-/* notes */
+/* notes and project pages */
 article { max-width: 74ch; }
 article p + p, article pre + p, article p + pre, article dl + p { margin-top: 1.1em; }
 article h2 { margin-top: 1.9em; }
-article pre { line-height: 1.5; color: var(--mute); overflow-x: auto; }
+article pre { line-height: 1.5; color: var(--mute); white-space: pre-wrap; overflow-wrap: anywhere; }
 article pre b, dt { font-weight: 400; color: #fff; }
 code { font: inherit; color: #fff; white-space: nowrap; }
 .flips code { display: inline-block; min-width: 24ch; }
@@ -72,7 +70,6 @@ article p + dl, article pre + dl { margin-top: 1.1em; }
   header { padding-bottom: 0; }
   .hood { position: static; margin-top: 18px; }
   h1.page, h2 { font-size: 19px; }
-  article pre { white-space: pre-wrap; }
 }
 /* phones: a closer crop, edge to edge, so the letters aren't specks. 14 letters are cut from each side and 9 lines from the bottom. */
 @media (max-width: 600px) {
@@ -82,4 +79,4 @@ article p + dl, article pre + dl { margin-top: 1.1em; }
   .flips code { display: block; min-width: 0; white-space: normal; }
   .flips dd + dt, .flips dd + dt + dd { margin-top: 8px; }
 }
-@media (prefers-reduced-motion: reduce) { .hood, .tag::after, .name::after { animation: none; transition: none; } }
+@media (prefers-reduced-motion: reduce) { .hood, .name::after { animation: none; transition: none; } }
