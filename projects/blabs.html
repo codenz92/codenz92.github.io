@@ -118,6 +118,7 @@
   <p>on macos, linux or windows, with rust installed:</p>
 <pre>cargo install --git https://github.com/codenz92/blabs
 blabs --list yourprogram</pre>
+  <p>it takes whole folders too, and opens .zip and .tar.gz files.</p>
 
   <h2>if it finds you</h2>
   <p>tell the compiler to swap your home folder for a ~. in rust, then in c:</p>
@@ -126,7 +127,7 @@ cc -ffile-prefix-map=$HOME=~ main.c</pre>
   <p>a key has to come out of the source. if anyone else has had the program, replace the key too.</p>
 
   <h2>what it misses</h2>
-  <p>anything compressed or encrypted, passwords, and nicknames you didn’t tell it about. finding nothing doesn’t mean you’re anonymous.</p>
+  <p>anything encrypted or packed in a format it can’t open, passwords, and nicknames you didn’t tell it about. finding nothing doesn’t mean you’re anonymous.</p>
 </article>
 </main>
 
